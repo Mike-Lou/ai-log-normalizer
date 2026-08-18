@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs and outputs
+*.log
+*.csv
+*.json
+normalized_output.json
+
+# OS files
+.DS_Store
+Thumbs.db
