@@ -23,6 +23,7 @@ This project unifies those formats into a single normalized schema, enabling con
 
 ## 🧩 Architecture Overview
 
+```text
 +-----------------------+
 |   Raw Log Sources     |
 |-----------------------|
@@ -32,8 +33,8 @@ This project unifies those formats into a single normalized schema, enabling con
 | Windows Event Logs    |
 | Custom JSON Logs      |
 +-----------+-----------+
-|
-v
+            |
+            v
 +-----------------------+
 |   Source Parsers      |
 | cloudtrail_parser.py  |
@@ -42,30 +43,26 @@ v
 | windows_parser.py     |
 | custom_parser.py      |
 +-----------+-----------+
-|
-v
+            |
+            v
 +-----------------------+
 |   Normalization Layer |
 | normalizer.py         |
 | ECS / OCSF mapping    |
 +-----------+-----------+
-|
-v
+            |
+            v
 +-----------------------+
 |   Unified Schema      |
 | normalized_output.json|
 +-----------+-----------+
-|
-v
+            |
+            v
 +-----------------------+
 |   Output Pipelines    |
 | save to file / API    |
 | forward to SIEM       |
 +-----------------------+
-
-Code
-
----
 
 ## ⚙️ Installation
 
